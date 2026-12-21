@@ -19,8 +19,7 @@ function App() {
 
         if (!geoData.results) throw new Error("Location not found");
 
-        const { latitude, longitude, timezone, name, country_code } =
-          geoData.results.at(0);
+        const { latitude, longitude, timezone, name } = geoData.results.at(0);
         setDisplayLocation(`${name}`);
 
         // 2) Getting actual weather
